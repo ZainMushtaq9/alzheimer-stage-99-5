@@ -1,0 +1,7 @@
+model,features,accuracy,f1_macro,precision_macro,recall_macro,train_accuracy,cv_accuracy,cv_f1_macro,test_n,recall_NonDemented,recall_VeryMildDemented,recall_MildDemented,recall_ModerateDemented
+"SVM (RBF, tuned) - pixels32",PCA(100) on 32x32 pixels,0.9189,0.937,0.9371,0.9375,1.0,0.8945,0.9134,493,0.9,0.8625,0.9875,1.0
+"SVM (RBF, tuned) - pixels64",PCA(150) on 64x64 pixels,0.9229,0.9407,0.9411,0.9406,1.0,0.8925,0.9117,493,0.9062,0.8812,0.975,1.0
+"SVM (RBF, tuned) - combined",65 hand-crafted + PCA(100) on 32x32 pixels,0.9108,0.9304,0.931,0.9312,1.0,0.8782,0.9007,493,0.8938,0.8375,0.9938,1.0
+"SVM (RBF, tuned) - handcrafted",63 hand-crafted features (mean kept),0.7769,0.8259,0.8288,0.8281,0.9995,0.7123,0.758,493,0.75,0.6625,0.9,1.0
+Random Forest,65 hand-crafted features,0.7181,0.7579,0.793,0.7475,1.0,0.6905,0.5981,493,0.725,0.5125,0.9062,0.8462
+Logistic Regression,65 hand-crafted features,0.5801,0.534,0.5177,0.6589,0.6149,0.5688,0.5365,493,0.725,0.3375,0.65,0.9231
