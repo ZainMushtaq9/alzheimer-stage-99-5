@@ -51,3 +51,9 @@ Augmented Alzheimer MRI Dataset (Kaggle slug `uraninjo/augmented-alzheimer-mri-d
 ## Rerunning
 
 Python 3.12.3 with NumPy, pandas, Matplotlib, Seaborn, Pillow, scikit-image, SciPy and scikit-learn. Place the image folders under `data/` next to the notebook (they are not shipped in the repo); the cached feature files (`features.csv`, `pixels.npy`, `pixels64.npy`, `labels.npy`) in the working folder are loaded directly when present. Run top to bottom — it regenerates `results_summary.csv`. All random seeds are fixed (`random_state=42`), so a rerun gives the same numbers.
+
+---
+
+**Author:** Muhammad Zain Mushtaq — AI/ML Engineer & Data Scientist, Multan, Pakistan
+
+**Portfolio:** [zainmushtaq9.github.io](https://zainmushtaq9.github.io/) · **LinkedIn:** [Muhammad Zain Mushtaq](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
